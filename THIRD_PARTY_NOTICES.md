@@ -47,7 +47,7 @@ IEEE、Springer llncs、USENIX 等)。这些模板的版权归各自会议/期�
 
 ## 3. SciKnot
 
-本蓝本继承 SciKnot(https://github.com/PADUSSICTY/SciKnot)的知识库机制与部分文档结构。
+本蓝本继承 SciKnot(https://github.com/NianDouBao777/SciKnot)的知识库机制与部分文档结构。
 SciKnot 与 SciKnot-ccfa-skills 均为 MIT 许可,可自由使用、修改与分发。
 
 ## 4. 思想来源

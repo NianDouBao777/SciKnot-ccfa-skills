@@ -35,7 +35,7 @@ for _stream in (sys.stdout, sys.stderr):
 BLUEPRINT_ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE_DIR = BLUEPRINT_ROOT / "template"
 BLUEPRINT_NAME = "SciKnot-ccfa-skills"
-BLUEPRINT_URL = "https://github.com/PADUSSICTY/SciKnot-ccfa-skills"
+BLUEPRINT_URL = "https://github.com/NianDouBao777/SciKnot-ccfa-skills"
 
 DIR_RE = re.compile(r'^\s*(?:#\s*|<!--\s*)?@(if|endif):(\!?[a-z0-9_-]+)(?:\s*-->)?\s*$')
 INLINE_RE = re.compile(r'@if:(\!?[a-z0-9_-]+) (.*?)@endif:\1', re.S)

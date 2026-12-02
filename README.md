@@ -1,7 +1,7 @@
 # SciKnot-ccfa-skills —— 联动 CCFA-Skills 的可定制 LLM 科研知识库构建蓝本
 
 > **Sci**ence + **Knot**(绳结)+ **ccfa**(CCFA-Skills 联动):
-> [SciKnot](https://github.com/PADUSSICTY/SciKnot) 让智能体把散落的科研知识打成"来源可溯、位置可归、生命周期可管"的结;
+> [SciKnot](https://github.com/NianDouBao777/SciKnot) 让智能体把散落的科研知识打成"来源可溯、位置可归、生命周期可管"的结;
 > **SciKnot-ccfa-skills 在此之上再架一层操作层**——把论文写作、评审、rebuttal、绘图、投稿检查、
 > idea 评审、文献检索、实验设计这些**科研动作**,交给计算机专业的 CCFA-Skills 技能家族(18 个 ccf-* 技能),
 > 并用法则把两层焊死:**知识层管"知识",操作层管"动作",谁都不越界。**
@@ -32,7 +32,7 @@
 > 再解决"计算机领域科研动作怎么做才专业、可审计"——通过联动 CCFA-Skills 技能家族,并用**强制实调、
 > 三接口隔离、产物工作台、人工评审更新门禁**四条法则约束联动,保证两个体系长期稳定共存。
 
-| 维度      | [SciKnot](https://github.com/PADUSSICTY/SciKnot)                           | **SciKnot-ccfa-skills(本项目)**                                                                 |
+| 维度      | [SciKnot](https://github.com/NianDouBao777/SciKnot)                           | **SciKnot-ccfa-skills(本项目)**                                                                 |
 |:------- |:-------------------------------------------------------------------------- |:-------------------------------------------------------------------------------------------- |
 | 定位      | LLM 科研知识库构建蓝本                                                              | SciKnot 知识库 × CCFA-Skills 科研技能的**联动蓝本**                                                      |
 | 架构      | 三层(L1 Raw / L2 Wiki / L3 Schema)+ 可选 L4 语义索引                               | 三层知识层 **+ 操作层**(本地 17 技能 + ccf-* 18 技能),双层分离                                                 |
@@ -149,7 +149,7 @@ git 维护门禁 + 隐私审计——全部默认参数来自一套真实运转�
 把下面这段话发给你的智能体(任意支持工具调用与本地文件访问的编码代理,
 DeepSeek Harness / Claude Code / Codex CLI 等均可),其余交给它:
 
-> 请阅读 https://github.com/PADUSSICTY/SciKnot-ccfa-skills 这个仓库的 README、customize.example.yaml
+> 请阅读 https://github.com/NianDouBao777/SciKnot-ccfa-skills 这个仓库的 README、customize.example.yaml
 > 与 docs/CCFA.md,然后逐项与我确认定制化清单(研究领域、主用智能体、是否用 Zotero、git 远端策略、
 > Obsidian 插件、全部阈值参数、以及 CCFA 联动段:是否启用、档位、范文策略等),
 > 帮我写好 customize.yaml,运行 bootstrap 生成我的科研知识库,
@@ -282,7 +282,7 @@ SciKnot-ccfa-skills/
 ## 上游致谢与许可证
 
 - [CCFA-Skills](https://github.com/mikubaka88/CCFA-Skills)(MIT,© 2026 Chaoyue Li):本蓝本联动的科研技能家族,18 个 ccf-* 技能以 bundle 方式随附(版本锁定 v0.13.0 lean,许可全文见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md));
-- [SciKnot](https://github.com/PADUSSICTY/SciKnot):本蓝本继承其知识库机制(三层架构、17 技能、治理机制、确定性门禁),两仓库独立演进、改进可双向回流;
+- [SciKnot](https://github.com/NianDouBao777/SciKnot):本蓝本继承其知识库机制(三层架构、17 技能、治理机制、确定性门禁),两仓库独立演进、改进可双向回流;
 - [Karpathy LLM Wiki Stack](https://github.com/ScrapingArt/Karpathy-LLM-Wiki-Stack)、[wanderloots LLM Wiki Core Setup](https://github.com/wanderloots-tutorials/vibe-coding/blob/main/wanderloots-llm-wiki-core-setup-v1.0.0.md);
 - 提炼自一套已建成、已集成 CCFA-Skills、至今日常运转的真实科研知识库——本蓝本的全部机制与默认参数均来自它的实践;
 - 作者暂未探索团队版本的科研知识库,欢迎大家探讨贡献。
