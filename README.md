@@ -23,6 +23,7 @@
 - [仓库结构与生成的库](#仓库结构与生成的库)
 - [日常使用指南](#日常使用指南)
 - [文档导航](#文档导航)
+- [关于「为什么只适配了 CCFA-Skills」](#关于为什么只适配了-ccfa-skills)
 - [上游致谢与许可证](#上游致谢与许可证)
 
 ## 与 SciKnot 的区别:一句话 + 一张表
@@ -269,6 +270,14 @@ SciKnot-ccfa-skills/
 | [customize.example.yaml](customize.example.yaml) | 定制化清单(逐项注释,含 ccfa 段)                              |
 | [CHANGELOG.md](CHANGELOG.md)                     | 版本变化记录                                            |
 | [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) | 第三方组件声明(CCFA-Skills MIT 署名等)                      |
+
+## 关于「为什么只适配了 CCFA-Skills」
+
+> 不同领域的科研 skill 使用接口千差万别——触发词、preflight 链、产物契约、配置层各不相同,
+> 一个蓝本不可能、也没必要一次适配所有 skill。作者目前只在自己的领域(计算机)挑选了
+> CCFA-Skills 这一个科研 skill 家族做了适配;欢迎大家针对不同领域、不同的科研 skill,
+> 参照 [docs/CCFA.md](docs/CCFA.md) 的集成模式(双层架构 / 三接口 / 产物工作台 / 更新门禁)
+> 来做适配与贡献。
 
 ## 上游致谢与许可证
 
