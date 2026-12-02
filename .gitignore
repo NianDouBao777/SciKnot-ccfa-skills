@@ -1,0 +1,14 @@
+# 用户自己的定制化清单(不入库)
+customize.yaml
+
+# Python
+__pycache__/
+*.pyc
+
+# 测试产物
+*.tmp
+.DS_Store
+Thumbs.db
+
+# gh 等工具的本机状态目录
+.local/

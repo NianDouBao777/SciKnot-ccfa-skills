@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "preferences": {
+    "extended_search": "auto",
+    "enhanced_document_parsing": "auto",
+    "reference_style_search": "on"
+  },
+  "ui": {
+    "language": "zh-CN",
+    "theme": "system"
+  }
+}

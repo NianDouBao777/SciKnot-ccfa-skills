@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# 维护门禁:提交前自动体检(契约见 Schema/command-reference.md)
+# 任何一条失败即阻止提交;--root 指向 git 仓库根。
+# Windows 注意:优先探测"真正可用"的 Python(避开微软商店的 python3 stub)。
+set -e
+find_python() {
+  for c in python python3 py; do
+    if command -v "$c" >/dev/null 2>&1; then
+      if "$c" --version >/dev/null 2>&1; then
+        echo "$c"
+        return 0
+      fi
+    fi
+  done
+  return 1
+}
+PY=$(find_python)
+if [ -z "$PY" ]; then
+  echo "[pre-commit] 未找到可用的 Python 3.8+,请先安装"
+  exit 1
+fi
+ROOT=$(git rev-parse --show-toplevel)
+"$PY" "$ROOT/scripts/wiki_tool.py" --root "$ROOT" doctor
+"$PY" "$ROOT/scripts/wiki_tool.py" --root "$ROOT" build
+"$PY" "$ROOT/scripts/wiki_tool.py" --root "$ROOT" lint
+"$PY" "$ROOT/scripts/wiki_tool.py" --root "$ROOT" source-lint
+"$PY" "$ROOT/scripts/audit_public.py" --root "$ROOT"
+echo "[pre-commit] 维护门禁通过"

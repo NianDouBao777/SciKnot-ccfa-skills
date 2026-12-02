@@ -1,0 +1,8 @@
+{
+  "userIgnoreFilters": [
+    "_templates/"
+  ],
+  "newFileLocation": "folder",
+  "newFileFolderPath": "Raw/Staging",
+  "attachmentFolderPath": "Raw/Files"
+}

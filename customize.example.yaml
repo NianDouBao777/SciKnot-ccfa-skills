@@ -1,0 +1,203 @@
+# =============================================================================
+# SciKnot-ccfa-skills · 定制化清单(示例)
+# -----------------------------------------------------------------------------
+# SciKnot-ccfa-skills 是 SciKnot 的 CCFA-Skills 联动版:在 SciKnot 的知识库机制
+# (三层架构 / 17 个本地技能 / 治理机制 / 确定性门禁)之上,联动 CCFA-Skills 科研技能
+# 家族(18 个 ccf-* 技能:写作/评审/rebuttal/绘图/投稿/idea/检索/实验/审计/编排)。
+#
+# 使用方法:
+#   1. 复制本文件为 customize.yaml(不要直接修改本示例):
+#        copy customize.example.yaml customize.yaml   (Windows)
+#        cp customize.example.yaml customize.yaml     (macOS / Linux)
+#   2. 逐项填写。标 [必填] 的必须填写;其余可沿用默认值。
+#   3. 生成你的知识库:
+#        python scripts/bootstrap.py --config customize.yaml --out <目标目录> [--git-init]
+#
+# 关于默认值:
+#   本清单的默认值全部来自提炼本蓝本的真实知识库(稀疏群智感知科研知识库)的原设置——
+#   尊重原设置,不放心的地方可以放心沿用;想改的地方直接改。
+#   所有定制项在生成的库中如何生效,见 docs/MAINTENANCE.md 的占位符契约表;
+#   CCFA 联动的定制项见本清单 ccfa: 段与 docs/CCFA.md。
+# =============================================================================
+
+project:
+  # [必填] 知识库名称。用于文档标题与生成目录命名(不含路径)。
+  vault_name: "Research"
+  # 生成目标目录(绝对路径,如 D:/MyResearch)。留空 = 当前目录下 ./<vault_name>。
+  vault_root: ""
+  # 库内正文语言约定:zh = 中文为主、术语英文 | en = 英文为主。
+  # 注:蓝本的规则文档本身是中文;本项只影响生成文件中的语言约定句与种子文件措辞。
+  language: "zh"
+
+user:
+  # 你是谁(可选,但建议填写:会写进生成库的 README 与实体页约定示例)。
+  name: ""          # 你的名字
+  institution: ""  # 机构
+  role: ""         # 身份(如 博士生/研究员/工程师)
+  advisor: ""      # 导师(可选;用于会议纪要模板与实体页示例)
+  homepage: ""     # 个人主页(可选)
+  github_username: ""  # 个人 GitHub 用户名(可选)
+
+agent:
+  # 主用智能体:任何支持工具调用与本地文件访问的编码代理都可以
+  # (DeepSeek Harness / Claude Code / Codex CLI / 其他)。默认 = 源知识库的选择。
+  name: "DeepSeek Harness (DSH)"
+  # 智能体入口文件(一般保持不变)。
+  entry_file: "AGENTS.md"
+  # 每次会话开始时对智能体说的话(通用兜底方式)。
+  # 若你的宿主原生支持 AGENTS.md 自动加载,或你已把这句话写入工作区预设/会话模板,可留空。
+  session_prompt: "先读 AGENTS.md,再开始工作。"
+  # 是否启用定时任务(lint 体检提醒 + 时效复核)。
+  # 若你的智能体/宿主不支持定时任务,改为 false,用日历或习惯代替。
+  scheduled_tasks: true
+  lint_reminder: "每周五"      # lint 体检提醒节奏
+  freshness_review: "每季度"   # freshness 全量复核节奏
+
+field:
+  # ============ 研究领域(蓝本中唯一"领域内容") ============
+  # 下面的示例值 = 源知识库(稀疏群智感知)的填写方式,照此格式换成你自己的领域。
+  name_zh: "稀疏群智感知"                                # [必填] 中文名
+  name_en: "Sparse Mobile Crowdsensing"                 # [必填] 英文名
+  parent:                                                # 上位领域(可选)
+    - "移动群智感知(Mobile Crowdsensing)"
+    - "城市计算(Urban Computing)"
+  description: |                                         # [必填] 一段话描述(核心问题)
+    群智感知利用大量普通用户携带的智能设备完成城市尺度的感知任务;
+    本领域面对的现实约束是:可用参与者少、覆盖时空分布不均、采样不完整、设备能力异构,
+    直接观测数据远不足以覆盖应用需求。研究如何在"感知数据稀疏"的前提下,
+    通过推理补全、参与者选择、质量控制等手段,以低成本获得可靠、连续、全域的感知结果。
+  core_tension: "感知数据稀疏(观测少、缺失多、非随机缺失)vs 应用对全域连续感知的需求"  # 核心矛盾(可选)
+  scope_in:                                             # 关注范围(可选)
+    - "稀疏采样下的数据推理与补全"
+    - "参与者选择与任务分配"
+    - "数据质量与真值发现"
+  scope_out:                                            # 暂不关注(可选)
+    - "与本领域无关的纯理论课题"
+  clusters:                                             # [必填] 初始主题簇(至少 1 个)
+    - name: "基础与建模"                                 # 簇名(目录外的逻辑分组)
+      hub: "稀疏群智感知基础"                            # 主题页(hub)文件名
+      covers: "问题形式化、感知矩阵、时空相关性、稀疏性度量、系统架构"
+    - name: "推理与补全"
+      hub: "感知数据推理与补全"
+      covers: "矩阵/张量补全、压缩感知、图信号处理、迁移学习、深度学习补全"
+    - name: "参与者与任务"
+      hub: "参与者选择与任务分配"
+      covers: "招募、选择、覆盖率、轨迹预测、移动性建模"
+    - name: "质量与真值"
+      hub: "数据质量与真值发现"
+      covers: "质量控制、真值发现、信誉模型、异常检测"
+    - name: "隐私与激励"
+      hub: "隐私保护与激励机制"
+      covers: "差分隐私、联邦学习、激励设计"
+    - name: "应用与系统"
+      hub: "应用与系统"
+      covers: "典型应用、原型系统"
+    - name: "研究方法"
+      hub: "研究方法与工具"
+      covers: "数据集、benchmark、实验方法论、论文写作"
+  glossary:                                             # 术语表(中文: 英文;可选)
+    群智感知: "Mobile Crowdsensing (MCS)"
+    稀疏群智感知: "Sparse Mobile Crowdsensing"
+    矩阵补全: "Matrix Completion"
+    张量补全: "Tensor Completion"
+    压缩感知: "Compressive Sensing"
+    参与者选择: "Participant Selection"
+    真值发现: "Truth Discovery"
+    差分隐私: "Differential Privacy"
+    联邦学习: "Federated Learning"
+    城市计算: "Urban Computing"
+  target_venues:                                        # 目标会议/期刊(可选;会建 Wiki/Venues 种子页)
+    - "MobiCom"
+    - "SenSys"
+    - "INFOCOM"
+    - "TMC"
+    - "IMWUT"
+  big_projects: []                                      # 大课题/在写的论文(可选;会建 Wiki/Projects 种子页)
+
+sources:
+  # 是否使用 Zotero 文献管理器。
+  #   true :PDF 由 Zotero 管理;bibkey 对齐 Better BibTeX Citation Key;
+  #          生成 zotero_sync.py(直读 zotero.sqlite 定位原文/生成 bib/批量建源卡)。
+  #   false:不生成 Zotero 相关脚本;bibkey 按"第一作者姓氏+年份+关键词"生成;
+  #          PDF 地址手记在源卡 FileLocation。
+  use_zotero: true
+  # Zotero 数据目录(留空 = 自动探测 ~/Zotero;通常不需要改)。
+  zotero_dir: ""
+  # 是否启用 arXiv 拉取脚本(arxiv_fetch.py)。
+  #   false 时脚本不生成,来源靠手动建源卡或文献管理器。
+  use_arxiv: true
+
+publishing:
+  # git 远端策略:local-only(仅本地 git)| private(私有远端)| public(公开远端)。
+  #   影响:生成库 README 的说明、隐私审计提示的措辞。
+  remote: "private"
+  # 是否把生成的库推送到个人 GitHub。true 时 bootstrap 会初始化 git 并启用维护门禁钩子。
+  push_github: false
+  # 是否在提交前门禁中启用隐私审计(audit_public.py)。public 远端必须为 true。
+  run_privacy_audit: true
+
+editor:
+  # 是否使用 Obsidian。false 时不生成 .obsidian 配置(规则文档仍保留插件说明供参考)。
+  use_obsidian: true
+  # 社区插件清单(Obsidian 插件 ID,生成 .obsidian/community-plugins.json)。
+  # 默认 = 源知识库实际使用的插件;在 Obsidian 中安装同名插件即可。
+  community_plugins:
+    - dataview            # 仪表盘(freshness 看板/活跃文献表)
+    - templater-obsidian  # 模板自动填充日期(模板文件夹指向 _templates/)
+    - file-explorer-plus  # 增强文件浏览
+    - folder-notes        # 文件夹注释
+    - smart-connections   # 语义关联(可选,按需安装)
+
+ccfa:
+  # ===== CCFA-Skills 科研技能家族联动(本版本的核心特性) =====
+  # CCFA-Skills:18 个 ccf-* 科研动作技能(论文写作/评审/rebuttal/科研绘图/投稿检查/
+  # idea 优化与评审/文献检索与监控/实验设计与科研工程/学术诚信审计/范文提炼/
+  # 项目脚手架/多阶段编排/技能铸造等),上游 https://github.com/mikubaka88/CCFA-Skills(MIT)。
+  # enabled=true(默认)时:18 个 ccf-* 技能 + skill-config/ 配置层 + examples/ 范文库 +
+  # 论文分级流水线 + ccf 强制实调条款(铁律 12)全部生效;
+  # enabled=false 时:回到纯 SciKnot 形态(17 个本地技能 + 12 步论文摄入),
+  # 不生成 ccf-* 技能与相关规则。
+  enabled: true
+  # 上游来源与版本(版本锁定,见生成的库 .agents/skills/CCFA_VERSION.md):
+  upstream: "https://github.com/mikubaka88/CCFA-Skills"
+  version: "v0.13.0"              # lean 轻量包
+  # 论文分级流水线默认档位(源知识库的敲定值;对话中用户点名阅读深度时以用户为准):
+  #   medium = 均衡:高相关 → 批判读 12 步(paper-high),中相关 → 精读 1–8 节(paper-medium)
+  #   high   = 深度:中相关也按更严格的深度要求执行
+  default_tier: "medium"
+  # 偏好档:写入 skill-config/ccfa/preferences.json
+  preference_profile: "balanced"  # balanced(均衡,默认)| custom(生成后自行编辑 preferences.json)
+  # 范文库起步策略:keep = 保留蓝本自带 2 张示例范文卡 | clean = 清空卡片、自建
+  examples: "keep"
+  # 更新门禁:ccf-* 技能永不自动更新(升级是人工评审事件,见 docs/CCFA.md §7)
+  auto_update: false
+
+thresholds:
+  # ---- 全部阈值参数(默认 = 源知识库的敲定值;改这里即可全局生效)----
+  size_limit_mb: 10             # 大文件阈值:>N MB 不入库,只记地址
+  coverage_sources: 10          # 覆盖度门槛:源卡 ≥N 后库结论方可作决策依据
+  coverage_cluster_papers: 2    # 目标主题簇最少论文数(覆盖度测试的一部分)
+  inactive_months: 1            # 文献降级提示阈值:last_used 超 N 个月
+  inactive_months_bc: 3         # importance=B/C 的降级阈值放宽月数
+  last_used_refresh_days: 7     # 查询时 last_used 距上次 >N 天则更新为当天
+  frontier_months: 12           # freshness=frontier 的年龄上限(月)
+  current_years: 3              # freshness=current 的年龄上限(年)
+  aging_years: 5                # freshness=aging 的年龄上限(年;超过即 classic)
+  hub_max_members: 15           # 主题簇成员数上限(超出建议拆簇)
+  backlink_ratio: 5             # 重力井预警倍数(单页入链 >N× 次大页面)
+  token_budget_ratio: 0.7       # 批量摄入 token 预算上限(模型输出上限的 N%)
+  pages_per_ingest_min: 5       # 一次摄入建/更页面数下限
+  pages_per_ingest_max: 15      # 一次摄入建/更页面数上限
+  max_iron_laws: 12             # AGENTS.md 核心铁律条数上限
+  max_agents_lines: 240         # AGENTS.md 全文行数上限(ccfa 联动版含铁律 12 与 §13,默认放宽至 240)
+  conflict_remind_weeks: 2      # 矛盾未裁决提醒阈值:超 N 周列入周报"需确认"
+  read_budget_pages: 5          # 按需记忆:单轮最多读知识页数
+  recall_top_k: 8               # 候选召回上限(关键词/向量召回)
+
+reading:
+  # 论文阅读框架。当前支持 12-step(源知识库的 12 步框架 + 三遍读法分层)。
+  paper_framework: "12-step"
+  # 阅读深度默认由智能体按"读前三问"自行判定(筛读/精读/批判);用户明确要求优先。
+  depth_auto: true
+  # 方法部分是论文解读重点:任何阅读深度都必须把方法详解展开到"能讲清机制"的程度。
+  method_focus: true

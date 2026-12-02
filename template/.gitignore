@@ -1,0 +1,22 @@
+# 系统
+.DS_Store
+Thumbs.db
+# Obsidian 机器状态(不提交)
+.obsidian/workspace*.json
+.obsidian/plugins/
+.obsidian/cache/
+.obsidian/logs/
+# 个人附件与二进制(只保留占位)
+Raw/Files/*
+!Raw/Files/.gitkeep
+# 草稿
+Drafts/
+# 语义索引缓存(可选 L4 层,可随时重建)
+.local/
+
+# Python
+__pycache__/
+*.pyc
+
+# CCFA 集成:skill 产物工作台(一次性产物不入版本库)
+Working/

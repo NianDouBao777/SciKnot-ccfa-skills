@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="860" viewBox="0 0 1320 860" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif">
+  <defs>
+    <marker id="arr4a7dbb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a7dbb"/></marker>
+    <marker id="arr2f7d6d" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2f7d6d"/></marker>
+    <marker id="arrb06a3a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#b06a3a"/></marker>
+    <marker id="arr7a5c9e" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7a5c9e"/></marker>
+    <marker id="arr5b6472" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5b6472"/></marker>
+    <marker id="arr2c5a94" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2c5a94"/></marker>
+  </defs>
+
+  <rect x="0" y="0" width="1320" height="860" rx="14" fill="#f7f9fb" stroke="#d7dee6"/>
+  <text x="660" y="32" font-size="26" font-weight="bold" fill="#23303f" text-anchor="middle">SciKnot-ccfa-skills · 双层架构与数据流</text>
+  <text x="660" y="60" font-size="14" font-weight="normal" fill="#6b7684" text-anchor="middle">知识层管「知识」,操作层管「动作」—— 只经接口互通,产物严格隔离</text>
+
+  <!-- ================= 左列:知识层 ================= -->
+  <rect x="40" y="100" width="520" height="540" rx="12" fill="#ffffff" stroke="#4a7dbb" stroke-width="2"/>
+  <path d="M 40 112 A 12 12 0 0 1 52 100 H 548 A 12 12 0 0 1 560 112 V 148 H 40 Z" fill="#4a7dbb"/>
+  <text x="300" y="131" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">知识层(图书馆)—— 领域事实与规范的唯一权威</text>
+
+  <rect x="60" y="155" width="480" height="70" rx="9" fill="#eef4fb" stroke="#9db8d8"/>
+  <text x="76" y="181" font-size="15" font-weight="bold" fill="#2c5a94">L1 原始层 Raw/ · 人类写,智能体只读</text>
+  <text x="76" y="204" font-size="12.5" font-weight="normal" fill="#3d4a59">源卡(元数据+地址,永不存全文)· 附件 · 数据集注册表</text>
+  <text x="76" y="220" font-size="11.5" font-weight="normal" fill="#3d4a59">BibTeX · Staging 收件箱</text>
+
+  <rect x="60" y="240" width="480" height="70" rx="9" fill="#eef4fb" stroke="#9db8d8"/>
+  <text x="76" y="266" font-size="15" font-weight="bold" fill="#2c5a94">L2 编译层 Wiki/ · 智能体写,人类只读</text>
+  <text x="76" y="289" font-size="12.5" font-weight="normal" fill="#3d4a59">概念/论文摘要/实体/主题/项目/实验/对比/综述/日志 · 全部互链</text>
+
+  <rect x="60" y="325" width="480" height="70" rx="9" fill="#eef4fb" stroke="#9db8d8"/>
+  <text x="76" y="351" font-size="15" font-weight="bold" fill="#2c5a94">L3 Schema 层 AGENTS.md + Schema/ · 共同演化</text>
+  <text x="76" y="374" font-size="12.5" font-weight="normal" fill="#3d4a59">12 条铁律(含 ccf 强制实调)· 字段/命名/检查清单 · ccfa 集成细则</text>
+
+  <rect x="60" y="410" width="480" height="70" rx="9" fill="#fdf6ec" stroke="#d9b98c"/>
+  <text x="76" y="436" font-size="15" font-weight="bold" fill="#9a6429">确定性门禁 scripts/ · 纯标准库,零依赖</text>
+  <text x="76" y="459" font-size="12.5" font-weight="normal" fill="#5c5347">doctor → build → lint → source-lint → 隐私审计,提交前自动执行</text>
+
+  <rect x="60" y="575" width="480" height="60" rx="9" fill="#fdf6ec" stroke="#d9b98c"/>
+  <text x="76" y="600" font-size="15" font-weight="bold" fill="#9a6429">Working/ · ccf 产物工作台(gitignore)</text>
+  <text x="76" y="622" font-size="12.5" font-weight="normal" fill="#5c5347">稿件 / 图 / 审稿意见等一次性产物 → 每轮「产物入库清单」勾选去留</text>
+
+  <text x="300" y="530" font-size="12" font-weight="normal" fill="#8a94a3" text-anchor="middle">知识层是唯一权威 —— 一切写入走门禁,一切遗忘走阶梯</text>
+
+  <!-- ================= 右列:操作层 ================= -->
+  <rect x="760" y="100" width="520" height="540" rx="12" fill="#ffffff" stroke="#2f7d6d" stroke-width="2"/>
+  <path d="M 760 112 A 12 12 0 0 1 772 100 H 1268 A 12 12 0 0 1 1280 112 V 148 H 760 Z" fill="#2f7d6d"/>
+  <text x="1020" y="131" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">操作层(操作指南)—— 谁定义的动作谁主流程</text>
+
+  <rect x="780" y="155" width="480" height="70" rx="9" fill="#eaf6f2" stroke="#8fc4b8"/>
+  <text x="796" y="181" font-size="15" font-weight="bold" fill="#1f6d5c">本地 llm-wiki 技能 ×17 · 知识生命周期</text>
+  <text x="796" y="204" font-size="12.5" font-weight="normal" fill="#31433d">ingest/query/lint/maintain/observe/paper-ingest · 触发词泛化</text>
+
+  <rect x="780" y="240" width="480" height="70" rx="9" fill="#eaf6f2" stroke="#8fc4b8"/>
+  <text x="796" y="262" font-size="15" font-weight="bold" fill="#1f6d5c">CCFA-Skills ccf-* 技能 ×18 · 科研动作</text>
+  <text x="796" y="282" font-size="11.5" font-weight="normal" fill="#31433d">写作 / 评审 / rebuttal / 绘图 / 投稿 / idea / 检索 / 实验 / 审计 / 编排</text>
+  <text x="796" y="297" font-size="11.5" font-weight="normal" fill="#31433d">强制实调(铁律 12)· preflight:humanization → common → rules</text>
+
+  <rect x="780" y="325" width="480" height="70" rx="9" fill="#fdf6ec" stroke="#d9b98c"/>
+  <text x="796" y="351" font-size="15" font-weight="bold" fill="#9a6429">冲突仲裁链 P0–P5</text>
+  <text x="796" y="374" font-size="12.5" font-weight="normal" fill="#5c5347">P0 诚信+安全铁律(指令不可覆盖)＞ 用户指令 ＞ 知识 ＞ 流程 ＞ 格式</text>
+
+  <rect x="780" y="410" width="480" height="70" rx="9" fill="#fbf1f1" stroke="#d9a9a9"/>
+  <text x="796" y="436" font-size="15" font-weight="bold" fill="#a04a4a">ccfa 更新门禁 · 永不自动更新</text>
+  <text x="796" y="459" font-size="12.5" font-weight="normal" fill="#5c4d4d">人工评审 → diff 复核四处 → 官方安装器重装 → 重验论文流水线</text>
+
+  <rect x="780" y="575" width="480" height="60" rx="9" fill="#eaf6f2" stroke="#8fc4b8"/>
+  <text x="796" y="600" font-size="15" font-weight="bold" fill="#1f6d5c">每轮「产物入库清单」</text>
+  <text x="796" y="622" font-size="12.5" font-weight="normal" fill="#31433d">L0 静默自动 / L1 一句话确认 / L2 勾选入库 · 全程留痕可审计</text>
+
+  <text x="1020" y="530" font-size="12" font-weight="normal" fill="#8a94a3" text-anchor="middle">操作层是操作指南 —— 谁定义的动作谁主流程</text>
+
+  <!-- ================= 中列:接口区 ================= -->
+  <rect x="600" y="420" width="150" height="75" rx="9" fill="#f3f0fa" stroke="#b3a6d9"/>
+  <text x="675" y="443" font-size="13" font-weight="bold" fill="#5f4f9e" text-anchor="middle">skill-config/</text>
+  <text x="675" y="461" font-size="11" font-weight="normal" fill="#4d4458" text-anchor="middle">ccfa 配置层</text>
+  <text x="675" y="477" font-size="11" font-weight="normal" fill="#4d4458" text-anchor="middle">规则 · 分级 prompt · 偏好</text>
+
+  <rect x="600" y="510" width="150" height="68" rx="9" fill="#f3f0fa" stroke="#b3a6d9"/>
+  <text x="675" y="533" font-size="13" font-weight="bold" fill="#5f4f9e" text-anchor="middle">examples/ 范文库</text>
+  <text x="675" y="551" font-size="11" font-weight="normal" fill="#4d4458" text-anchor="middle">风格 few-shot</text>
+  <text x="675" y="565" font-size="11" font-weight="normal" fill="#4d4458" text-anchor="middle">范文卡 · INDEX 检索</text>
+
+  <path d="M 780 200 H 541" fill="none" stroke="#2c5a94" stroke-width="2" marker-start="url(#arr2c5a94)" marker-end="url(#arr2c5a94)"/>
+  <path d="M 760 268 H 541" fill="none" stroke="#5b6472" stroke-width="2" marker-end="url(#arr5b6472)"/>
+  <path d="M 760 305 H 541" fill="none" stroke="#2f7d6d" stroke-width="2" marker-end="url(#arr2f7d6d)"/>
+  <path d="M 640 420 V 285 H 781" fill="none" stroke="#b06a3a" stroke-width="2" marker-end="url(#arrb06a3a)"/>
+  <path d="M 755 510 V 298 H 781" fill="none" stroke="#7a5c9e" stroke-width="2" marker-end="url(#arr7a5c9e)"/>
+  <path d="M 765 310 V 605 H 541" fill="none" stroke="#b06a3a" stroke-width="2" marker-end="url(#arrb06a3a)"/>
+  <path d="M 541 612 H 781" fill="none" stroke="#b06a3a" stroke-width="2" marker-end="url(#arrb06a3a)"/>
+
+  <g><circle cx="660" cy="182" r="10" fill="#ffffff" stroke="#2c5a94" stroke-width="1.8"/><text x="660" y="185.5" font-size="11" font-weight="bold" fill="#2c5a94" text-anchor="middle">0</text></g>
+  <g><circle cx="660" cy="250" r="10" fill="#ffffff" stroke="#5b6472" stroke-width="1.8"/><text x="660" y="253.5" font-size="11" font-weight="bold" fill="#5b6472" text-anchor="middle">1</text></g>
+  <g><circle cx="620" cy="287" r="10" fill="#ffffff" stroke="#2f7d6d" stroke-width="1.8"/><text x="620" y="290.5" font-size="11" font-weight="bold" fill="#2f7d6d" text-anchor="middle">2</text></g>
+  <g><circle cx="691" cy="396" r="10" fill="#ffffff" stroke="#b06a3a" stroke-width="1.8"/><text x="691" y="399.5" font-size="11" font-weight="bold" fill="#b06a3a" text-anchor="middle">3</text></g>
+  <g><circle cx="740" cy="330" r="10" fill="#ffffff" stroke="#7a5c9e" stroke-width="1.8"/><text x="740" y="333.5" font-size="11" font-weight="bold" fill="#7a5c9e" text-anchor="middle">4</text></g>
+  <g><circle cx="560" cy="590" r="10" fill="#ffffff" stroke="#b06a3a" stroke-width="1.8"/><text x="560" y="593.5" font-size="11" font-weight="bold" fill="#b06a3a" text-anchor="middle">5</text></g>
+  <g><circle cx="700" cy="592" r="10" fill="#ffffff" stroke="#b06a3a" stroke-width="1.8"/><text x="700" y="595.5" font-size="11" font-weight="bold" fill="#b06a3a" text-anchor="middle">6</text></g>
+
+  <rect x="545" y="640" width="211" height="70" rx="9" fill="#ffffff" stroke="#c3ccd6" stroke-dasharray="5 4"/>
+  <text x="552" y="658" font-size="9" font-weight="normal" fill="#2c5a94">⓪ 本地读写库</text>
+  <text x="552" y="673" font-size="9" font-weight="normal" fill="#5b6472">① query 读库</text>
+  <text x="552" y="688" font-size="9" font-weight="normal" fill="#2f7d6d">② observe 提案入库</text>
+  <text x="552" y="703" font-size="9" font-weight="normal" fill="#b06a3a">③ preflight 读配置</text>
+  <text x="678" y="658" font-size="9" font-weight="normal" fill="#7a5c9e">④ 取范文卡</text>
+  <text x="678" y="673" font-size="9" font-weight="normal" fill="#b06a3a">⑤ 落 Working</text>
+  <text x="678" y="688" font-size="9" font-weight="normal" fill="#b06a3a">⑥ 产物清单</text>
+  <text x="678" y="703" font-size="9" font-weight="normal" fill="#8a94a3">箭头 = 流向</text>
+
+  <!-- ================= 底部:定制化系统 ================= -->
+  <text x="660" y="732" font-size="16" font-weight="bold" fill="#23303f" text-anchor="middle">定制化系统:一张清单生成「你的知识库」</text>
+  <rect x="60" y="745" width="320" height="50" rx="9" fill="#eef4fb" stroke="#9db8d8"/>
+  <text x="220" y="769" font-size="14" font-weight="bold" fill="#2c5a94" text-anchor="middle">customize.yaml 定制化清单</text>
+  <text x="220" y="787" font-size="11.5" font-weight="normal" fill="#3d4a59" text-anchor="middle">领域 / 智能体 / Zotero / GitHub / 插件 / 阈值 / ccfa</text>
+  <path d="M 385 770 H 465" fill="none" stroke="#5b6472" stroke-width="2" marker-end="url(#arr5b6472)"/>
+  <rect x="470" y="745" width="310" height="50" rx="9" fill="#eef4fb" stroke="#9db8d8"/>
+  <text x="625" y="769" font-size="14" font-weight="bold" fill="#2c5a94" text-anchor="middle">bootstrap.py 生成器</text>
+  <text x="625" y="787" font-size="11.5" font-weight="normal" fill="#3d4a59" text-anchor="middle">替换占位符 · 裁剪条件块 · 生成种子</text>
+  <path d="M 785 770 H 875" fill="none" stroke="#5b6472" stroke-width="2" marker-end="url(#arr5b6472)"/>
+  <rect x="880" y="745" width="380" height="50" rx="9" fill="#eaf6f2" stroke="#8fc4b8"/>
+  <text x="1070" y="769" font-size="14" font-weight="bold" fill="#1f6d5c" text-anchor="middle">你的知识库(出生即健康)</text>
+  <text x="1070" y="787" font-size="11.5" font-weight="normal" fill="#31433d" text-anchor="middle">生成后自动跑全部门禁:doctor / build / lint / 隐私审计 ✓</text>
+</svg>
