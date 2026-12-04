@@ -25,6 +25,7 @@
 - [文档导航](#文档导航)
 - [关于「为什么只适配了 CCFA-Skills」](#关于为什么只适配了-ccfa-skills)
 - [上游致谢与许可证](#上游致谢与许可证)
+- [作者的碎碎念](#作者的碎碎念)
 
 ## 与 SciKnot 的区别:一句话 + 一张表
 
@@ -286,6 +287,12 @@ SciKnot-ccfa-skills/
 - [Karpathy LLM Wiki Stack](https://github.com/ScrapingArt/Karpathy-LLM-Wiki-Stack)、[wanderloots LLM Wiki Core Setup](https://github.com/wanderloots-tutorials/vibe-coding/blob/main/wanderloots-llm-wiki-core-setup-v1.0.0.md);
 - 提炼自一套已建成、已集成 CCFA-Skills、至今日常运转的真实科研知识库——本蓝本的全部机制与默认参数均来自它的实践;
 - 作者暂未探索团队版本的科研知识库,欢迎大家探讨贡献。
+
+## 作者的碎碎念
+
+这个项目里生成的许多文本，其实更适合先交给 AI 去阅读、整理，再在此基础上创造。所以各位在使用知识库时，如果遇到难以理解的地方，不必否定自己，尽力就好，别让自己变得和 AI 一样僵硬。面对冰冷的技术革新，我希望我们都能尽可能地保留住生而为人的那点温暖。
+
+但我们依然要成为一个优秀的提问者：无论是对这个世界，还是对我们自己，好的问题才会带来对的答案。然后，再去成为一个合格的解决者：无论是对项目课题，还是对我们的生命，好的解法才会带来对的结果。
 
 ## 许可证
 
